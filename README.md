@@ -1,12 +1,12 @@
 # My First Project
 
-Welcom to my first GitHub project!
+Welcome to my first GitHub project!
 
-This is a simple project to lern how to use Git and GitHub.
+This is a simple project to learn how to use Git and GitHub.
 
 ## What is Git?
 
-Git is a tool that helps you trakc changes in your code over time.
+Git is a tool that helps you track changes in your code over time.
 
 ## What is GitHub?
 
